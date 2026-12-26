@@ -40,7 +40,7 @@ Each skill is **one self-contained `SKILL.md`**. It works when copied into a ski
 ## Install (Claude Code)
 
 ```bash
-git clone https://github.com/PHANTOMTONYT/motion-design-skills.git
+git clone https://github.com/iamsaipreetham/motion-design-skills.git
 ```
 
 To use the skills in every project, copy them to `~/.claude/skills/`:
@@ -97,7 +97,7 @@ This repository contains no third-party video, footage or artwork; it only links
 
 **Sai Preetham**, who builds voice agents and is learning Rust in public.
 
-[LinkedIn](https://www.linkedin.com/in/saipreethamnoman) · [Instagram @quant.kid](https://www.instagram.com/quant.kid) · [GitHub](https://github.com/PHANTOMTONYT)
+[LinkedIn](https://www.linkedin.com/in/saipreethamnoman) · [Instagram @quant.kid](https://www.instagram.com/quant.kid) · [GitHub](https://github.com/iamsaipreetham)
 
 ## License
 
