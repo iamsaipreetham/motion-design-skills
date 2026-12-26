@@ -93,6 +93,12 @@ Each skill's "Study these" section links the public posts it learned from, credi
 
 This repository contains no third-party video, footage or artwork; it only links to them.
 
+## Built by
+
+**Sai Preetham**, who builds voice agents and is learning Rust in public.
+
+[LinkedIn](https://www.linkedin.com/in/saipreethamnoman) · [Instagram @quant.kid](https://www.instagram.com/quant.kid) · [GitHub](https://github.com/PHANTOMTONYT)
+
 ## License
 
 MIT, see [LICENSE](LICENSE). The example videos were made with these skills and are covered by the same licence.
